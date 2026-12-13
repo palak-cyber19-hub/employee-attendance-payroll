@@ -1,0 +1,5 @@
+{
+    "standard_hours_per_day": 8,
+    "overtime_multiplier": 1.5,
+    "paid_leave_policy": "All Leave entries are treated as paid leave in this sample policy. Configure this file and payroll.py if the organisation has a leave limit."
+}

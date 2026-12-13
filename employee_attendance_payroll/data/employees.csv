@@ -1,0 +1,11 @@
+employee_id,name,department,monthly_basic_salary,per_day_salary
+E001,Aarav Sharma,Engineering,42000,1909.09
+E002,Diya Verma,Human Resources,36000,1636.36
+E003,Kabir Singh,Finance,39000,1772.73
+E004,Meera Gupta,Engineering,45000,2045.45
+E005,Rohan Kumar,Sales,34000,1545.45
+E006,Ananya Rao,Human Resources,38000,1727.27
+E007,Vivaan Patel,Finance,41000,1863.64
+E008,Sara Khan,Sales,35500,1613.64
+E009,Arjun Mehta,Engineering,47000,2136.36
+E010,Isha Malhotra,Operations,37000,1681.82
