@@ -140,5 +140,5 @@ The program compares employee attendance against the distinct dates present in t
 - Add automated unit tests.
 
 ## Author
-
-Add your name and academic details here before publishing the repository.
+Palak
+2nd year AIML(CSE) Undergraduate
